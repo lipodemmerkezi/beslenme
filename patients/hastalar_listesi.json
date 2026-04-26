@@ -1,0 +1,1002 @@
+[
+  {
+    "id": 1767391305002,
+    "isim": "assa",
+    "not": "",
+    "arsiv": false,
+    "sonGuncelleme": "2026-02-18T11:52:46.637Z",
+    "maxHafta": 3
+  },
+  {
+    "id": 1770815092890,
+    "isim": "AYLA BİLDİRCİN",
+    "not": "",
+    "arsiv": false,
+    "sonGuncelleme": "2026-04-22T06:53:55.459Z"
+  },
+  {
+    "id": 1773407118306,
+    "isim": "AYŞE BAKAR",
+    "not": "",
+    "arsiv": false,
+    "sonGuncelleme": "2026-04-23T07:00:16.731Z"
+  },
+  {
+    "id": 1775824998883,
+    "isim": "AYŞE BALCI",
+    "not": "",
+    "arsiv": false,
+    "sonGuncelleme": "2026-04-23T06:20:10.838Z"
+  },
+  {
+    "id": 1771248768545,
+    "isim": "BÜŞRA DİRMİLLİ",
+    "not": "",
+    "arsiv": false,
+    "sonGuncelleme": "2026-04-22T07:26:04.191Z"
+  },
+  {
+    "id": 1757324016572,
+    "isim": "deneme",
+    "not": "",
+    "arsiv": false,
+    "sonGuncelleme": "2026-02-18T20:49:08.984Z",
+    "telefonAranacak": true
+  },
+  {
+    "id": 1776927057688,
+    "isim": "EMEL ARICI",
+    "not": "",
+    "arsiv": false,
+    "sonGuncelleme": "2026-04-23T09:46:44.079Z"
+  },
+  {
+    "id": 1771392709116,
+    "isim": "FATMA MUTLUEL",
+    "not": "",
+    "arsiv": false,
+    "sonGuncelleme": "2026-04-22T07:31:16.763Z"
+  },
+  {
+    "id": 1770919269212,
+    "isim": "GÜLAY KOZAĞAÇLI",
+    "not": "",
+    "arsiv": false,
+    "sonGuncelleme": "2026-04-22T07:16:09.446Z"
+  },
+  {
+    "id": 1775798648983,
+    "isim": "GÜLER AŞIK",
+    "not": "",
+    "arsiv": false,
+    "sonGuncelleme": "2026-04-23T06:29:20.160Z"
+  },
+  {
+    "id": 1771411071902,
+    "isim": "HATİCE KANA",
+    "not": "",
+    "arsiv": false,
+    "sonGuncelleme": "2026-04-22T07:35:59.178Z"
+  },
+  {
+    "id": 1776537190028,
+    "isim": "MELTEM ŞENER",
+    "not": "",
+    "arsiv": false,
+    "sonGuncelleme": "2026-04-24T06:19:29.397Z"
+  },
+  {
+    "id": 1772634255861,
+    "isim": "MERVE KARAKAYA",
+    "not": "",
+    "arsiv": false,
+    "sonGuncelleme": "2026-04-23T06:42:34.173Z"
+  },
+  {
+    "id": 1774958245290,
+    "isim": "NEDİME TAŞATAN",
+    "not": "",
+    "arsiv": false,
+    "sonGuncelleme": "2026-04-23T06:39:00.343Z"
+  },
+  {
+    "id": 1774856991917,
+    "isim": "NEDRET SAÇAR",
+    "not": "",
+    "arsiv": false,
+    "sonGuncelleme": "2026-04-22T06:32:45.609Z"
+  },
+  {
+    "id": 1771411435987,
+    "isim": "NİHAL GÜLDAŞ",
+    "not": "",
+    "arsiv": false,
+    "sonGuncelleme": "2026-04-22T10:59:05.009Z"
+  },
+  {
+    "id": 1775571617515,
+    "isim": "NURAN AYTAR",
+    "not": "",
+    "arsiv": false,
+    "sonGuncelleme": "2026-04-23T06:31:33.816Z"
+  },
+  {
+    "id": 1772552063401,
+    "isim": "ÖZGÜR ÇATALTAŞ",
+    "not": "",
+    "arsiv": false,
+    "sonGuncelleme": "2026-04-23T06:38:44.469Z"
+  },
+  {
+    "id": 1775153824193,
+    "isim": "ÖZÜM ÖZDEN",
+    "not": "",
+    "arsiv": false,
+    "sonGuncelleme": "2026-04-23T06:33:34.405Z"
+  },
+  {
+    "id": 1776414065894,
+    "isim": "REYHAN ÇAMKIR",
+    "not": "",
+    "arsiv": false,
+    "sonGuncelleme": "2026-04-23T06:22:18.080Z"
+  },
+  {
+    "id": 1772195725290,
+    "isim": "REYHAN YILDIRIM",
+    "not": "",
+    "arsiv": false,
+    "sonGuncelleme": "2026-04-22T11:05:26.851Z"
+  },
+  {
+    "id": 1774352603470,
+    "isim": "SEHER YILMAZ",
+    "not": "",
+    "arsiv": false,
+    "sonGuncelleme": "2026-04-23T06:44:46.008Z"
+  },
+  {
+    "id": 1754989193464,
+    "isim": "SELVER KURU",
+    "not": "",
+    "arsiv": false,
+    "sonGuncelleme": "2026-04-22T06:29:46.113Z"
+  },
+  {
+    "id": 1771666827630,
+    "isim": "SEMA SARAÇOĞLU",
+    "not": "",
+    "arsiv": false,
+    "sonGuncelleme": "2026-04-22T11:11:02.805Z"
+  },
+  {
+    "id": 1776171880065,
+    "isim": "SERPİL KAYA",
+    "not": "",
+    "arsiv": false,
+    "sonGuncelleme": "2026-04-23T06:48:02.421Z"
+  },
+  {
+    "id": 1770919132571,
+    "isim": "SEVCAN ERTÜRK",
+    "not": "",
+    "arsiv": false,
+    "sonGuncelleme": "2026-04-22T07:10:58.520Z"
+  },
+  {
+    "id": 1774278203728,
+    "isim": "ŞENAY KARAKUŞ İNANÇ",
+    "not": "",
+    "arsiv": false,
+    "sonGuncelleme": "2026-04-23T06:50:25.187Z"
+  },
+  {
+    "id": 1774277380602,
+    "isim": "TÜLİN CAN",
+    "not": "",
+    "arsiv": false,
+    "sonGuncelleme": "2026-04-23T06:46:09.189Z"
+  },
+  {
+    "id": 1754729971660,
+    "isim": "--- DR. ZELİHA BERBER",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-08-09T15:02:05.166Z",
+    "telefonAranacak": false
+  },
+  {
+    "id": 1763115074002,
+    "isim": "ABİDE KILINÇ",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-02-06T06:49:58.770Z"
+  },
+  {
+    "id": 1766496007546,
+    "isim": "ADİLE BİLGEN",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-03-19T05:54:02.508Z"
+  },
+  {
+    "id": 14,
+    "isim": "ALEV KAYA",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-10-10T07:00:04.836Z",
+    "telefonAranacak": false
+  },
+  {
+    "id": 1762502723552,
+    "isim": "ALİYE KAYAK",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-11-07T08:07:13.773Z"
+  },
+  {
+    "id": "aslihan_ozgur",
+    "isim": "ASLIHAN ÖZGÜR",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-10-29T11:29:19.503Z"
+  },
+  {
+    "id": 1753368154662,
+    "isim": "AYŞE KOYUNCU",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-10-19T12:24:09.570Z"
+  },
+  {
+    "id": 1756892141471,
+    "isim": "AYŞEGÜL FAROOQ",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-11-28T14:19:20.855Z"
+  },
+  {
+    "id": 26,
+    "isim": "BAHRİYE YEŞİM DEMİR",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-10-19T12:24:40.285Z"
+  },
+  {
+    "id": 1769508087867,
+    "isim": "BEHİÇE GİRGİN",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-04-24T06:24:15.704Z"
+  },
+  {
+    "id": 1758967175048,
+    "isim": "BELGİN ALTINTAŞ",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-12-19T06:30:32.336Z"
+  },
+  {
+    "id": 1754643407630,
+    "isim": "BENSU DANSIK",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-11-05T18:53:44.295Z"
+  },
+  {
+    "id": 21,
+    "isim": "BERİN KARADAĞ",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-12-05T13:52:31.954Z"
+  },
+  {
+    "id": 1760778175367,
+    "isim": "BERNA EMREOĞLU ÇERÇİ",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-01-09T13:19:31.914Z"
+  },
+  {
+    "id": 27,
+    "isim": "BETÜL GENÇ",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-09-16T07:49:59.731Z",
+    "telefonAranacak": false
+  },
+  {
+    "id": 1764693551037,
+    "isim": "BETÜL HASİBE GÜMELİ",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-02-27T12:35:07.970Z"
+  },
+  {
+    "id": 1753424223460,
+    "isim": "BETÜL TAŞDEMİR",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-08-15T12:52:37.455Z",
+    "telefonAranacak": false
+  },
+  {
+    "id": 1755786135649,
+    "isim": "BEYZA MUTLUBAŞ",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-11-18T17:55:25.360Z"
+  },
+  {
+    "id": 1768455197835,
+    "isim": "BEYZANUR ÇALIŞKANER",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-01-15T05:40:33.397Z"
+  },
+  {
+    "id": 1765362422151,
+    "isim": "BÜŞRA SEVİNÇ",
+    "not": ".",
+    "arsiv": true,
+    "sonGuncelleme": "2025-12-10T10:34:59.782Z"
+  },
+  {
+    "id": 1766758515662,
+    "isim": "BÜŞRA TÜRK",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-03-19T05:54:14.887Z"
+  },
+  {
+    "id": 1761132822533,
+    "isim": "CEMİLE DUMAN",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-01-16T09:04:01.655Z"
+  },
+  {
+    "id": 1759823132552,
+    "isim": "ÇAĞLA YALÇIN",
+    "not": "hiperastnasiyom",
+    "arsiv": true,
+    "sonGuncelleme": "2026-01-02T08:52:50.514Z"
+  },
+  {
+    "id": 1763456859279,
+    "isim": "DAMLA ERDEMİR",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-02-16T13:36:50.296Z"
+  },
+  {
+    "id": 33,
+    "isim": "DEFNE SERİNKEN",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-09-03T10:26:33.350Z",
+    "telefonAranacak": false
+  },
+  {
+    "id": 1758182519427,
+    "isim": "DENİZ CAN",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-03-13T11:50:44.224Z"
+  },
+  {
+    "id": 6,
+    "isim": "DERYA BAYINDIR",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-09-24T07:58:37.624Z",
+    "telefonAranacak": false
+  },
+  {
+    "id": 19,
+    "isim": "DİLEK DEĞERLİ ŞAHİN",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-09-03T10:25:26.570Z",
+    "telefonAranacak": false
+  },
+  {
+    "id": 1754324589056,
+    "isim": "DUDU ŞAN",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-11-05T18:54:13.478Z"
+  },
+  {
+    "id": 1755431420273,
+    "isim": "ECE ALGEL",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-11-12T11:55:41.861Z"
+  },
+  {
+    "id": 1755519160955,
+    "isim": "EDA NESİBE YAVUZ",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-11-18T17:59:05.244Z"
+  },
+  {
+    "id": 1758363414882,
+    "isim": "EDA TOPUZ",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-12-15T05:51:26.160Z"
+  },
+  {
+    "id": 1769178950408,
+    "isim": "EDANUR MUŞTU",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-04-17T07:20:23.944Z"
+  },
+  {
+    "id": 11,
+    "isim": "EMİNE KAVALA",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-09-16T07:50:28.076Z",
+    "telefonAranacak": false
+  },
+  {
+    "id": "esi_n_karakus",
+    "isim": "ESİN KARAKUŞ",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-09-27T10:03:24.271Z",
+    "telefonAranacak": false
+  },
+  {
+    "id": 1756892753290,
+    "isim": "EŞMEN KAYA ALPARSLAN",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-11-28T14:19:04.292Z"
+  },
+  {
+    "id": 22,
+    "isim": "FADİME AKÇAY",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-09-27T10:04:23.340Z",
+    "telefonAranacak": false
+  },
+  {
+    "id": 1762436432500,
+    "isim": "FADİME ERSÖZ",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-11-06T13:45:41.025Z"
+  },
+  {
+    "id": 1768483105415,
+    "isim": "FATMA ACAR",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-04-10T12:38:44.834Z"
+  },
+  {
+    "id": 1765463655006,
+    "isim": "FATMA DERE KABAN",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-03-06T06:05:40.970Z"
+  },
+  {
+    "id": 1760209082156,
+    "isim": "FATMA ERDEN",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-01-02T08:52:43.388Z"
+  },
+  {
+    "id": "fatma_kok_sarigoz",
+    "isim": "FATMA KÖK SARIGÖZ",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-10-18T12:02:24.132Z",
+    "telefonAranacak": true
+  },
+  {
+    "id": 1772874673529,
+    "isim": "FATMA ÖZATA",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-04-07T05:44:17.082Z"
+  },
+  {
+    "id": 1776259815574,
+    "isim": "FATMA VAROL",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-04-15T13:53:52.252Z"
+  },
+  {
+    "id": "fi_gen_tezman",
+    "isim": "FİGEN TEZMAN",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-11-05T18:54:58.480Z"
+  },
+  {
+    "id": 1758006200062,
+    "isim": "FİLİZ DAĞTEKİN",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-12-15T05:51:37.182Z"
+  },
+  {
+    "id": 25,
+    "isim": "FİSUN YANAL",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-09-16T07:47:24.148Z",
+    "telefonAranacak": false
+  },
+  {
+    "id": 1758261102105,
+    "isim": "GÜLCE  COŞKUN ŞENTÜRK",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-12-15T05:51:48.812Z"
+  },
+  {
+    "id": 1760719296910,
+    "isim": "GÜLÇİN ÇUKURLUOĞLU",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-01-09T13:19:21.452Z"
+  },
+  {
+    "id": 1767964393528,
+    "isim": "GÜLDEN ERDOĞAN",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-04-03T14:04:49.071Z"
+  },
+  {
+    "id": "gulden_ugur",
+    "isim": "GÜLDEN UĞUR",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-10-17T11:31:24.440Z"
+  },
+  {
+    "id": 1765462608002,
+    "isim": "GÜLER ÖZTÜRK",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-03-06T06:05:59.755Z"
+  },
+  {
+    "id": 1762498481517,
+    "isim": "GÜLİN HAZER",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-01-23T14:44:12.500Z"
+  },
+  {
+    "id": 1760622904766,
+    "isim": "GÜLİZAR SIRIK",
+    "not": "kolesistektomi olmuş",
+    "arsiv": true,
+    "sonGuncelleme": "2026-01-09T13:19:50.950Z"
+  },
+  {
+    "id": 1766222650929,
+    "isim": "HACER GÖKMEN",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-03-13T11:49:56.965Z"
+  },
+  {
+    "id": 1762498493498,
+    "isim": "HACER YILBAŞI",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-01-23T14:44:27.067Z"
+  },
+  {
+    "id": 1766823295271,
+    "isim": "HAFİZE KUZU",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-03-19T05:54:30.781Z"
+  },
+  {
+    "id": 5,
+    "isim": "HAFİZE TOK",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-01-12T07:21:40.984Z"
+  },
+  {
+    "id": 1769408210926,
+    "isim": "HALİME BİLGE",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-03-01T09:59:57.019Z"
+  },
+  {
+    "id": 29,
+    "isim": "HANIM AĞCA",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-09-03T10:25:50.122Z",
+    "telefonAranacak": false
+  },
+  {
+    "id": 9,
+    "isim": "HATİCE AYDIN",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-09-03T10:27:11.020Z",
+    "telefonAranacak": false
+  },
+  {
+    "id": 32,
+    "isim": "HATİCE KESER",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-08-15T12:52:54.078Z",
+    "telefonAranacak": false
+  },
+  {
+    "id": 12,
+    "isim": "HATİCE OKTAŞ",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-10-16T09:22:32.204Z"
+  },
+  {
+    "id": 1768481992664,
+    "isim": "HATİCE SUDENUR OKCU",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-02-27T06:47:04.835Z"
+  },
+  {
+    "id": 1769416152265,
+    "isim": "HATİCE SÜMER",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-04-17T07:21:04.723Z"
+  },
+  {
+    "id": 28,
+    "isim": "HAZAL AYDIN",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-09-03T10:25:38.241Z",
+    "telefonAranacak": false
+  },
+  {
+    "id": 1767173076752,
+    "isim": "HURİ KUŞANÇ",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-03-27T06:58:57.962Z"
+  },
+  {
+    "id": 1753424091164,
+    "isim": "HURİYE ÖMERCİOĞLU",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-09-03T09:22:08.189Z",
+    "telefonAranacak": false
+  },
+  {
+    "id": "hulya_kosar",
+    "isim": "HÜLYA KOŞAR",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-01-16T09:04:15.113Z"
+  },
+  {
+    "id": 1754742912160,
+    "isim": "HÜLYA ÖZCAN",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-08-09T15:02:36.956Z",
+    "telefonAranacak": false
+  },
+  {
+    "id": 1760598825699,
+    "isim": "Hümeyra Deliktaş Gündem",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-11-18T06:01:33.019Z"
+  },
+  {
+    "id": 1767951379228,
+    "isim": "İLKNUR ÇOLAK",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-04-03T14:05:06.762Z"
+  },
+  {
+    "id": 1775823064060,
+    "isim": "LATİFE ÇELİK",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-04-10T12:42:45.442Z"
+  },
+  {
+    "id": 1756392741234,
+    "isim": "MERAL GERÇEK",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-11-28T14:18:55.056Z"
+  },
+  {
+    "id": "meryem_karadag_unnu",
+    "isim": "MERYEM KARADAĞ ÜNNÜ",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-10-19T12:25:06.354Z"
+  },
+  {
+    "id": 1761143881676,
+    "isim": "MİLAY KÖRÜK",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-01-16T09:03:48.752Z"
+  },
+  {
+    "id": 1765432114949,
+    "isim": "MİRAY DİKMEN MAYDA",
+    "not": "KETEN TOHUMU VE KETEN TOHUMU EKMEĞİ EKLEME",
+    "arsiv": true,
+    "sonGuncelleme": "2026-03-06T06:06:14.059Z"
+  },
+  {
+    "id": 1770626667412,
+    "isim": "NECMİYE BERBER",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-02-09T14:07:04.846Z"
+  },
+  {
+    "id": 1754749185310,
+    "isim": "NEVİN ŞAHAL",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-11-04T13:06:50.830Z"
+  },
+  {
+    "id": 1758535184458,
+    "isim": "NURDAN DURAN",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-01-16T09:03:16.693Z"
+  },
+  {
+    "id": 1755786084102,
+    "isim": "ÖZLEM MAZIOĞLU",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-11-18T17:55:44.970Z"
+  },
+  {
+    "id": 1756361169098,
+    "isim": "PAKİZE AKÇAY",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-11-28T14:18:45.955Z"
+  },
+  {
+    "id": 1755637379268,
+    "isim": "RABİA DERMAN SÖĞÜT",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-11-18T17:56:17.209Z"
+  },
+  {
+    "id": 1755637305672,
+    "isim": "RANA NUR GÜNDÜZ",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-11-18T17:56:01.534Z"
+  },
+  {
+    "id": 1753684609441,
+    "isim": "RUBERF YILMAZER",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-10-19T12:24:19.270Z"
+  },
+  {
+    "id": 1766212623301,
+    "isim": "SEDA DAĞLI",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-03-13T11:50:09.543Z"
+  },
+  {
+    "id": 1763106441530,
+    "isim": "SEDA FİDAN",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-02-16T13:37:08.423Z"
+  },
+  {
+    "id": 1754647389858,
+    "isim": "SEDA SÜRGİT",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-11-04T12:38:04.338Z"
+  },
+  {
+    "id": "seda_sengun",
+    "isim": "SEDA ŞENGÜN",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-10-16T07:29:25.625Z"
+  },
+  {
+    "id": 1765462930655,
+    "isim": "SEHER DERE",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-03-06T06:06:28.401Z"
+  },
+  {
+    "id": "selma_tural",
+    "isim": "SELMA TURAL",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-11-05T18:56:44.362Z"
+  },
+  {
+    "id": 1758028246241,
+    "isim": "SEVAL BAŞÖZ",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-12-15T05:52:20.582Z"
+  },
+  {
+    "id": 24,
+    "isim": "SEVGİ DOĞAN",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-12-15T05:52:34.955Z"
+  },
+  {
+    "id": 31,
+    "isim": "SEVİLAY CEYLAN",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-08-15T12:54:31.611Z",
+    "telefonAranacak": false
+  },
+  {
+    "id": 1763105671727,
+    "isim": "SUDE NAZ ŞENYÜZ",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-02-11T13:33:43.930Z"
+  },
+  {
+    "id": 23,
+    "isim": "ŞEFİKE BAY",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-09-24T07:55:54.234Z",
+    "telefonAranacak": false
+  },
+  {
+    "id": 1757654874094,
+    "isim": "ŞEHNAZE AYDOĞAN",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-12-15T05:52:02.826Z"
+  },
+  {
+    "id": 20,
+    "isim": "ŞENAY UZAKGİDER",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-10-10T05:59:26.227Z",
+    "telefonAranacak": false
+  },
+  {
+    "id": 1769241433390,
+    "isim": "ŞENGÜL ATAKUL",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-04-17T07:21:20.688Z"
+  },
+  {
+    "id": "tuba_atas",
+    "isim": "TUBA ATAŞ",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-09-09T08:22:25.614Z",
+    "telefonAranacak": false
+  },
+  {
+    "id": "tuba_gul",
+    "isim": "TÜBA GÜL",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-10-17T12:20:06.041Z"
+  },
+  {
+    "id": 1758703908942,
+    "isim": "TÜLAY ÖNEM",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-09-25T07:07:10.928Z",
+    "telefonAranacak": false
+  },
+  {
+    "id": 1762608419949,
+    "isim": "ÜMMÜHAN ŞENLİKCİ",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-01-30T06:49:08.224Z"
+  },
+  {
+    "id": 1769879023538,
+    "isim": "ÜMRAN KILLI",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-04-24T06:24:59.801Z"
+  },
+  {
+    "id": 1765957620106,
+    "isim": "VİLDAN APA",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-03-13T11:50:27.265Z"
+  },
+  {
+    "id": 1758963337228,
+    "isim": "YAĞMUR GÜLMEZ",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-12-19T06:30:42.543Z"
+  },
+  {
+    "id": "yasemi_n_varlioglu",
+    "isim": "YASEMİN VARLIOĞLU",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2026-01-23T14:44:43.579Z"
+  },
+  {
+    "id": 1757200250253,
+    "isim": "YELİZ ÖZEN",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-12-05T13:52:18.204Z"
+  },
+  {
+    "id": 13,
+    "isim": "ZEYNEP KAPLAN",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-10-05T09:02:27.300Z",
+    "telefonAranacak": false
+  },
+  {
+    "id": 1753424305796,
+    "isim": "ZEYNEP NUR ÖZKAYA",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-09-24T07:59:04.338Z",
+    "telefonAranacak": false
+  },
+  {
+    "id": 1755948454187,
+    "isim": "ZEYNEP ŞENTÜRK",
+    "not": "",
+    "arsiv": true,
+    "sonGuncelleme": "2025-11-18T17:59:42.309Z"
+  }
+]
